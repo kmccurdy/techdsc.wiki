@@ -13,5 +13,18 @@ ID + Link | Title | Date | Submitter
 [P2](https://github.com/kmccurdy/techdsc/wiki/P2-Input-DSC-Vienna1) | Input DSC Vienna1 | 28.06.2018 | DSC Vienna1
 [P3](https://github.com/kmccurdy/techdsc/wiki/P3-Proposal-for-reform-of-education-media--and-technology-related-subjects-and-topics-in-School,-university-as-well-as-the-public-sector-like-libraries) | Proposal for reform of education media and technology related subjects and topics in School, university as well as the public sector like libraries | 30.06.2018 | Christian Kasners, thematic DSC democratic technologies
 [P4](https://github.com/kmccurdy/techdsc/wiki/P4-Input-DSC-Vienna2) | Input DSC Vienna2 | 30.06.2018 | DSC Vienna2
-
-
+[P5](https://github.com/kmccurdy/techdsc/wiki/P5-Proposal-for-mitigating-precarisation-and-fostering-workers-rights-for-screenworkers,-digital-creatives,-artists,-workers-in-the-so-called-gig-economy) | Proposal for mitigating precarisation and fostering workers rights for screenworkers, digital creatives, artists, workers in the so called gig economy | 01.07.2018 | Christian Kasners, thematic DSC democratic technologies
+[P6](https://github.com/kmccurdy/techdsc/wiki/P6-European-Autonomous-Data-Network) | European autonomous data network | 02.07.2018  | David Schwertgen, thematic DSC democratic technologies
+[P7](https://github.com/kmccurdy/techdsc/wiki/P7-European-Public-Media-Platform)  | European progressive media platform | 02.07.2018 | David Schwertgen, thematic DSC democratic technologies
+[P8](https://github.com/kmccurdy/techdsc/wiki/P8-Tech-Pillar-Suggestions-DSC-Lower-Austria) | Tech Pillar Suggestions | 04.07.2018 | Peter F. Mayer, DSC Lower Austria 1
+[P9](https://github.com/kmccurdy/techdsc/wiki/P9-Questionnaire-submitted-by-Diego-Naranjo-(DiEM25-Belgium,-NC-member-and-Anna-Mazgal)) | Questionnaire submitted by Diego Naranjo (DiEM25 Belgium, NC member and Anna Mazgal) | 05.07.2018 | Diego Naranjo, DSC Belgium, NC Belgium, Anna Mazgal
+[P10](https://github.com/kmccurdy/techdsc/wiki/P10-National-and-Regional-Online-Voting-Platform) | National and Regional Online Voting Platform | 05.07.2018 | Christos Piniatides, thematic DSC democratic technologies
+[P11](https://github.com/kmccurdy/techdsc/wiki/P11-Principles-for-technology-policy-and-framing-the-politics-of-technology) | Principles for technology policy and framing the politics of technology | 05.07.2018 | Joren De Wachter, NC Belgium, thematic DSC democratic technologies
+[P12](https://github.com/kmccurdy/techdsc/wiki/P12-Work-force-and-data) | Work force and data | 06.07.2018 | Annette Fröhlich, Harry Unger, DSC Wiesbaden
+[P13](https://github.com/kmccurdy/techdsc/wiki/P13-Addition-to-proposal-Autonomous-Data-Network) | Addition to proposal Autonomous Data Network | 07.07.2018 | Arne Babenhauserheide
+[P14](https://github.com/kmccurdy/techdsc/wiki/P14-Proposal-for-a-%E2%80%9ECitizen%E2%80%99s-Research-and-Innovation-platform%E2%80%9C) | Proposal for a „Citizen’s Research and Innovation platform“ | 07.07.2018 | DSC Karlsruhe
+[P15](https://github.com/kmccurdy/techdsc/wiki/P15-Labor-Intelligence---Shared-Worker-Governance---Cooperative-Intelligence) | Labor Intelligence / Shared Worker Governance / Cooperative Intelligence | 10.07.2018 | Kate McCurdy, thematic DSC democratic technologies
+[P16](https://github.com/kmccurdy/techdsc/wiki/P16-Public-Digital-Identity) | Public Digital Identity | 10.07.2018 | Kate McCurdy, thematic DSC democratic technologies
+[P17](https://github.com/kmccurdy/techdsc/wiki/P17-Proposal-Input-from-Carlo) | Proposal Input from Carlo | 11.07.2018 | Carlo von Lynx, thematic DSC democratic technologies
+[P18](https://github.com/kmccurdy/techdsc/wiki/P18-Intellectual-Property-for-Contributors) | Intellectual Property for Contributors | 19.07.2018 | Steven Kavanagh
+[P19](https://github.com/kmccurdy/techdsc/wiki/P19--Reclaiming-Europe%E2%80%99s-digital-sovereignty-through-a-genuinely-democratic-social-media-platform) |  Reclaiming Europe’s digital sovereignty through a genuinely democratic social media platform | 31.07.2018 | Kris Bloch, DSC Vienna
