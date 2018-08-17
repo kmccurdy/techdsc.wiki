@@ -518,6 +518,11 @@ Protocol: Kate
       - consensus: yes -> if we circulate to outside experts, be transparent re: who's seen it, and which aspects of the external feedback were incorporated
    - **guidelines** for giving feedback would be useful
      - encourage reference to proposal numbers
+     - process for gathering feedback within forum? 
+   - feedback process challenges:
+     - get people to give *usable* feedback - not general comments, but specific text -> number paragraphs
+     - useful to give *publicly* (forum), but should also enable private channel (email) for those who wish to remain anonymous
+     - need to show what we do with feedback -> use similar structure as proposals; number and cite? -> how to show that Diem is a collaborative movement
 - paper goals
     - Joren: could increase readability - reduce repetition - currently: very highbrow
        - eventual goal: reduce to 8-second clip for news
@@ -537,6 +542,7 @@ Protocol: Kate
       - Joren: Ch 1
       - Kate: Ch 4
     - feedback from Renata: she should comment tonight, and circulate this weekend
+    - Christoph to include short guidelines for feedback
 
 
 
