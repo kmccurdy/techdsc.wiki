@@ -533,6 +533,9 @@ Protocol: Kate
     - Christoph to send around assembled draft by Sunday afternoon
     - final commentary from everyone to be gathered by Monday evening
     - pick another section you haven't written and do suggested edits for voice, mistakes, etc...
+      - David: intro
+      - Joren: Ch 1
+      - Kate: Ch 4
     - feedback from Renata: she should comment tonight, and circulate this weekend
 
 
