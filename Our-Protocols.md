@@ -518,6 +518,22 @@ Protocol: Kate
       - consensus: yes -> if we circulate to outside experts, be transparent re: who's seen it, and which aspects of the external feedback were incorporated
    - **guidelines** for giving feedback would be useful
      - encourage reference to proposal numbers
+- paper goals
+    - Joren: could increase readability - reduce repetition - currently: very highbrow
+       - eventual goal: reduce to 8-second clip for news
+    - David: many readers of the *paper* will be professionals, attentive to flaws - aim for clearer language on later draft
+    - Christoph: over rewriting, think of clarifying but keeping detail
+    - leave out preamble, go for proposals? -> need some context, overarching narrative
+    - Kate to do English editing at final stage
+    - challenge: establishing unified voice
+- are we confident to have something that can go out Sunday or Monday?
+    - everyone: yes, with qualifications / more input to come tomorrow!
+    - keep titles + structure even if unfinished - otherwise people won't comment on topics
+- next steps
+    - Christoph to send around assembled draft by Sunday afternoon
+    - final commentary from everyone to be gathered by Monday evening
+    - pick another section you haven't written and do suggested edits for voice, mistakes, etc...
+    - feedback from Renata: she should comment tonight, and circulate this weekend
 
 
 
