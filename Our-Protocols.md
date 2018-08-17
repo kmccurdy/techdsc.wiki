@@ -488,7 +488,7 @@ Kate, Christoph, Carlo
 Protocol: Kate
 
 
-####### August 2
+###### August 2
 Coordination
 Kate, Christoph, David
 
@@ -502,6 +502,22 @@ Kate, Christoph, David
 
     - David: short-term goal - privacy by design / privacy by default
 
+
+##### August 17
+
+Participants: Christoph, Joren, David, Kate
+
+Protocol: Kate
+
+- feedback process 
+   - Mark is the guy overseeing the paper process
+   - we have some freedom with the feedback process
+   - how much feedback do we think we need?
+      -> Christoph: in the middle - we could use comments within the paper to guide the reader / ask for targeted feedback
+   - can we include feedback from non-Diemers?
+      - consensus: yes -> if we circulate to outside experts, be transparent re: who's seen it, and which aspects of the external feedback were incorporated
+   - **guidelines** for giving feedback would be useful
+     - encourage reference to proposal numbers
 
 
 
