@@ -9,7 +9,6 @@ There are a number of problems in relation with technology that have existed eit
 Data Protection and Privacy:
 
 In the field of data protection and privacy, there are many issues that have been on the spotlight in recent years: The Snowden revelations and some of the Wikileaks leaks revealed the magnitude of surveillance by public and private actors. Scandals at Facebook (most recently the Cambridge Analytica usage of personal data enabled by Facebook) brought into the light problems of profiling for political purposes and abuses of personal data without the knowledge of both users and non-users of these services. In the short-term, the most ambitious implementation of the General Data Protection Regulation (GDPR) should be encouraged. In the medium-term, in order to ensure a global approach, we should push non-EU states to facilitate the expansion of similar standards via the signature and ratification by all States of the Convention 108 of the Council of Europe.
- <lynX> This assumes GDPR actually achieves the goal. See https://youbroketheinternet.org/GDPR for a criticism why GDPR may in large part fail to actually achieve the intended goals.
 The wide usage of insecure communications (unencrypted emails and messenger apps (so-called OTTs), sms, others) have created the standard of communication for unaware citizens. In the very short-term (before end of 2018), the ePrivacy Regulation needs to be adopted with, among other clauses, one ensuring privacy by design and by default in all hardware and software used in the EU. 
 
 Oligopolies/Duopolies: 
