@@ -28,3 +28,4 @@ ID + Link | Title | Date | Submitter | Used in chapter of green paper
 [P17](https://github.com/kmccurdy/techdsc/wiki/P17-Proposal-Input-from-Carlo) | Proposal Input from Carlo | 11.07.2018 | Carlo von Lynx, thematic DSC democratic technologies
 [P18](https://github.com/kmccurdy/techdsc/wiki/P18-Intellectual-Property-for-Contributors) | Intellectual Property for Contributors | 19.07.2018 | Steven Kavanagh
 [P19](https://github.com/kmccurdy/techdsc/wiki/P19--Reclaiming-Europe%E2%80%99s-digital-sovereignty-through-a-genuinely-democratic-social-media-platform) |  Reclaiming Europe’s digital sovereignty through a genuinely democratic social media platform | 31.07.2018 | Kris Bloch, DSC Vienna
+[P20](https://github.com/kmccurdy/techdsc/wiki/P20-Proposal:-Algorithmic-Accountability) | Algorithmic Accountability | 4.08.2018 | Kate McCurdy & Claudio Agosti, thematic DSC democratic technologies
