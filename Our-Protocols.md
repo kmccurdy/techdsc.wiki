@@ -545,7 +545,7 @@ Protocol: Kate
     - Christoph to include short guidelines for feedback
 
 
-Tues Aug 28
+#### Tues Aug 28
 Christoph, Joren, David, Kate
 
 goals for v2 of paper:
