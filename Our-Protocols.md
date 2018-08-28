@@ -545,6 +545,40 @@ Protocol: Kate
     - Christoph to include short guidelines for feedback
 
 
+Tues Aug 28
+Christoph, Joren, David, Kate
 
+goals for v2 of paper:
 
+* shorter and easier - re-org, edit, move technical explanations to addenda
+* need more contributions
+  * from experts - can read paper
+  * from members - distill in shorter points? how to connect, make accessible 
+* turn into a story, make relevant: *frame* the debate
+
+-> much shorter, distilled version, starting with the story: 1-2 paragraphs on each topic -> general principles
+  focus on goals, not technical solution
+  
+- expert feedback? transparent, incorporated
+- work on github? 
+- connection to other pillars? (esp. labor) - need to show relevance
+
+- each chapter: why should you care?
+
+- different way of organizing our ideas? - move away from 'nerdview', organize along progressive traditions
+  - liberal: preserve freedom of individual
+  - socialist: means of production, need public ownership, democratic control
+  - democratic: collective decision-making, transparency
+  - not addressed ecological
+  - commons, new forms of ownership between state and market
+  - labor
+  - feminism
+
+- joren's ten principles - could be another organizational structure
+- automation tax - link explicitly to UBG
+- ask for membership "office hours"? -> after version 2
+
+action items:
+- each of us do a one-pager summarizing whole picture and/or section by next call
+  - David to do a blog for Berlin group
 
