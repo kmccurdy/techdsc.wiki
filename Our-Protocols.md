@@ -561,6 +561,7 @@ goals for v2 of paper:
   
 - expert feedback? transparent, incorporated
 - work on github? 
+  - let's try!!
 - connection to other pillars? (esp. labor) - need to show relevance
 
 - each chapter: why should you care?
@@ -579,6 +580,21 @@ goals for v2 of paper:
 - ask for membership "office hours"? -> after version 2
 
 action items:
-- each of us do a one-pager summarizing whole picture and/or section by next call
+- each of us do a one-pager summarizing whole picture and/or section by next call on github wiki (then... videos??)
   - David to do a blog for Berlin group
+  - Kate to put master version on Github master branch
+- next call (Tues 5pm): discuss how we work together on github
+
+Concentrate more on the goal we want to achieve (Joren)
+It should express more the general stance or vision of DiEM25
+Why should you care?
+Liberal standpoint
+Ecological standpoint
+Socialist standpoint / Labour
+Feminist standpoint
+
+One-Pager about the TechPillar Paper / One-Pager about designated chapter   ---> put in the wiki
+Consultation Hour after the 2nd Paper (DiEMers give feedback in a Zoom call)
+
+Next call: 5pm on tuesday 18.08.04
 
