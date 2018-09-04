@@ -598,3 +598,16 @@ Consultation Hour after the 2nd Paper (DiEMers give feedback in a Zoom call)
 
 Next call: 5pm on tuesday 18.08.04
 
+## Tues Sept 4
+
+participants: Kate, Christoph, Joren
+
+- how to structure feedback?
+  - refer to forum thread posts by number
+  - feedback via email to be listed on github
+  - targeted feedback to be added directly to paragraphs on github
+  - meta feedback - general overview - to be framed as question
+  - audience?
+- Joren: framing arguments - as statement vs as question: reformulate issues with same premise
+  - not giving perfect solution, but setting agenda for right solution to come
+
