@@ -611,3 +611,25 @@ participants: Kate, Christoph, Joren
 - Joren: framing arguments - as statement vs as question: reformulate issues with same premise
   - not giving perfect solution, but setting agenda for right solution to come
 
+## Tues Sept 12
+
+participants: Kate, Christoph, David
+
+- push back deadline - end of October
+- European Spring: best to propose amendment by Sept 25
+  - strategic: what proposal could catch on for the ES platform?
+- new ideas to bring into V2
+  - Voting platform (P10) - ? if only about internal structure in Diem?
+  - data unions
+  - connection to European New Deal: PPDP, Universal Basic Dividend
+  - connection to labor: labor intelligence, platform cooperatives
+  - connection to environment: green transition
+  - connection to feminism
+  - connection to migration: public digital identity regardless of citizenship - ?
+  - explicitly outline technology for collective decision-making / collective governance
+- restructure paper according to narrative
+
+actions:
+  - David - resume of one-pages
+  - until next week, each write short-term goal one-pager to summarize priorities for European Spring
+  - everyone read the IPPR paper!
