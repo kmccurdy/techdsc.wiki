@@ -633,3 +633,5 @@ actions:
   - David - resume of one-pages
   - until next week, each write short-term goal one-pager to summarize priorities for European Spring
   - everyone read the IPPR paper!
+
+HOMEWORK  CHECK OUT: IPPR Institute for Progressive Policy Research  - Digital Commonwealth (Re_invent Anti Monopoly Rights, Regulation, Build Digital Infrastructures as a Collective Good)  - Resume of all One Pagers (David)  - Resume of Short Term Goals / Goals for ES (all of us)  - Copy the feedback from Forum and e-Mail in the github Wiki (Christoph, David)  END HOMEWORK
