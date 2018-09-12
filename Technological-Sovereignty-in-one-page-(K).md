@@ -29,6 +29,7 @@ We say:
   * Cooperative ownership of platforms
   * Funding the Universal Basic Dividend through taxing intellectual property (*and automation?*)
   * *(Voting platform, from P10 which we neglected to include, whoops)*
+  * *?Data unions (to be developed in v2 of paper)?*
 
 
 To ensure technology that works for us, not against us - that mitigates rather than exacerbates social inequality, that includes rather than excludes marginalized voices, that strengthens social fabric and the circulation of information rather than ripping communities apart - we need democratic control and accountability over technological development and its outcomes: we must actively craft the technological tools to build the society we want. In the end, the solutions must come not from technology, but from us.
