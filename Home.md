@@ -6,7 +6,7 @@ Welcome to the techdsc wiki!
 * [Notes on touchpoints with other pillars](https://github.com/kmccurdy/techdsc/wiki/Notes-on-Potential-Touchpoints-with-Other-Pillars)
 
 # Feedback to v1
-[F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-2018---condensed)
+[F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-2018---condensed) | General Feeback from Peter F. Mayer [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/3) 
 
 # Proposals
 
