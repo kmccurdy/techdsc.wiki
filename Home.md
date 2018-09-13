@@ -6,7 +6,7 @@ Welcome to the techdsc wiki!
 * [Notes on touchpoints with other pillars](https://github.com/kmccurdy/techdsc/wiki/Notes-on-Potential-Touchpoints-with-Other-Pillars)
 
 # Feedback to v1
-[F1]
+[F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-2018---condensed)
 
 # Proposals
 
