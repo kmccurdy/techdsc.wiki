@@ -7,6 +7,7 @@ Welcome to the techdsc wiki!
 
 # Feedback to v1
 ID + Link | Content | Original Source
+--- | --- | --- 
 [F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-2018---condensed) | General Feeback from Peter F. Mayer | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/3) 
 
 # Proposals
