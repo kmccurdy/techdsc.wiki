@@ -57,3 +57,7 @@ Does the proposed European Autonomous Data Network help consumers? I can’t see
 The Sections 2.1 and 2.2 are ambiguous about their usage of the terms, mix up Internet, Web and data storage and are wrong in the narrative. And it is pretty easy to show, that it is unrealistic, to say the least.
 
 ### We need to concentrate on legal instead of technicalities. Rules and fines for companies and providers, enforceable rights for users. And there are pressing problems like the platform economy with the like as AirBnB which makes cities unlivable and further inequality.
+
++++
+
+[Ext.Link](https://netzpolitik.org/2018/den-datenfischern-die-netze-kappen-ideen-gegen-die-marktmacht-der-plattformen/)
