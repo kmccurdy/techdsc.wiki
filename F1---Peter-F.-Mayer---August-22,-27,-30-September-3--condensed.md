@@ -60,4 +60,4 @@ The Sections 2.1 and 2.2 are ambiguous about their usage of the terms, mix up In
 
 +++
 
-[Ext.Link](https://netzpolitik.org/2018/den-datenfischern-die-netze-kappen-ideen-gegen-die-marktmacht-der-plattformen/)
+[Den Datenfischern die Netze kappen: Ideen gegen die Marktmacht der Plattformen](https://netzpolitik.org/2018/den-datenfischern-die-netze-kappen-ideen-gegen-die-marktmacht-der-plattformen/)
