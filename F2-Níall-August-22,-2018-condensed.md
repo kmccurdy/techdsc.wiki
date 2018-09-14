@@ -1,0 +1,7 @@
+Hope you don’t mind me replying here rather than on email. I did my masters dissertation on platforms, well tried too anyway, so here are my two cents!
+
+First, we need to understand what a platform is. The best definition I saw was from Hagiu & Wright (2011) which says a platform is “an organisation that creates value primarily enabling direct interactions between two (or more) distinct types of affiliated customers”. Simply, it allows two or more individuals to connect, whereas previously they were unable too. The platform as an intermediary between the users controls the flow of information and so is able to collect as much data on users as they want (which is why they have an advantage over non-platform firms!).
+
+The two main ways I thought could limit the influence of platforms/two-sided markets (pretty much the same thing when you get down to nitty gritty details) are through ****creating better anti-competitive measures based on network theory**** and though a **Universal Basic Income or Universal Basic Services**.
+
+The organisational structure of platforms is very different from anything that has come before it. From a network perspective, we can find those with the too much influence by analysing the position of firms in a network. If it turns out that from these measures that certain firms and their owners have too much influence, then how can we buffer the general population from being taken advantage of, especially with the rise of automation of jobs? One way is through a UBI or UBS.
