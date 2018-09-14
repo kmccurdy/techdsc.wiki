@@ -61,3 +61,7 @@ The Sections 2.1 and 2.2 are ambiguous about their usage of the terms, mix up In
 +++
 
 [Den Datenfischern die Netze kappen: Ideen gegen die Marktmacht der Plattformen](https://netzpolitik.org/2018/den-datenfischern-die-netze-kappen-ideen-gegen-die-marktmacht-der-plattformen/)
+
+My constructive suggestion is **to delete chapter 2.1 and 2.2** because they are ambiguous about the usage of the terms, mixes up Internet, Web and data storage and are wrong in the narrative. And it is pretty easy to show, that they are unrealistic, to say the least.
+
+The Netzpolitik sugggestions are much more thought through and are a good basis for the tech pillar. Of course there are a lot of other things which need to be covered, some of them are in the draft, some of them are missing.
