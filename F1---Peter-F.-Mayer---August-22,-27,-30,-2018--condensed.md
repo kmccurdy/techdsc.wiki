@@ -28,3 +28,7 @@ There is **no point in suggesting technical solutions** like European Autonomous
 In view of the continuing negative influence of most of the social networks, the surveillance capitalism and the growing surveillance by governments we **need to stress user rights, consumer protection, regulation of the tech industry and enforceabilty of rights and rules**. This draft does by far not meet the requirements.
 
 +++
+
+Emphasizing consumer protection and regulation certainly requires also legal experts. The technicians can deliver the inputs, which has happened with this first draft and the various inputs to the questionaire. 
+
+****But we need now experts in regulation, expertise about experience of data protection authorities, legal expertise about consumer protection etc.
