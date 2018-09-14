@@ -20,7 +20,7 @@ Ad 32) As far as a European Social Media Platform is concerned - see above the h
 
 +++
 
-[Ext. Link](https://www.nytimes.com/2018/08/21/world/europe/facebook-refugee-attacks-germany.html)
+[Facebook Fueled Anti-Refugee Attacks in Germany, New Research Suggests](https://www.nytimes.com/2018/08/21/world/europe/facebook-refugee-attacks-germany.html)
 
 Facebook an all other social media need to be held accountable. The need to be treated as any other media (newspapers, TV, …) and be regulated like utilities. This needs to be our priority as this is going to influence society in a very negative way.
 There is **no point in suggesting technical solutions** like European Autonomous Data Network or a European Social Media Platform instead of political solutions. I regard it even counter productive as it prevents political solutions with a vague hope of something in a distant future.
