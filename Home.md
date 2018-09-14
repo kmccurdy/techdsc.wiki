@@ -12,6 +12,7 @@ ID + Link | Content | Original Source
 [F2](https://github.com/kmccurdy/techdsc/wiki/F2-N%C3%ADall-August-22,-2018-condensed) | Feedback on Platform / Two-Sided Markets from Níall | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/8)
 [F3](https://github.com/kmccurdy/techdsc/wiki/F3-Miguel_I-August-28-&-30,-2018-condensed) | Proposal: European Education Digital Platform from Miguel_I | [DiEM25 Forum](https://discuss.diem25.org/t/proposal-european-education-digital-platform/15029)
 [F4](https://github.com/kmccurdy/techdsc/wiki/F4-EdgarH-September-2,3,-2018-condensed)| General Feedback from EdgarH | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/24)
+[F5] | General Feedback from C1983 | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/27)
 
 # Proposals
 
