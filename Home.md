@@ -9,7 +9,7 @@ Welcome to the techdsc wiki!
 ID + Link | Content | Original Source
 --- | --- | --- 
 [F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-2018---condensed) | General Feeback from Peter F. Mayer | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/3) 
-[F2] | Feedback on Platform / Two-Sided Markets from Níall | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/8)
+[F2](https://github.com/kmccurdy/techdsc/wiki/F2-N%C3%ADall-August-22,-2018-condensed) | Feedback on Platform / Two-Sided Markets from Níall | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/8)
 # Proposals
 
 ID + Link | Title | Date | Submitter | Used in chapter of green paper
