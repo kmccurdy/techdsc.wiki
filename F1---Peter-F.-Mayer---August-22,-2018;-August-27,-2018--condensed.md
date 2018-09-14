@@ -17,3 +17,14 @@ Ad 32) As far as a European Social Media Platform is concerned - see above the h
 ****I suggest to turn the piece upside down and put users rights, consumer protection, strict rules for the tech industry and how to enforce rights and rules front and center as short term goals.**** Here we need to seek partnerships with other political forces.
 
 ****Short term goal also needs to be to make sure that elections can happen without undue influence via fake news in social media.**** This is in our own best interest.
+
++++
+
+[Ext. Link](https://www.nytimes.com/2018/08/21/world/europe/facebook-refugee-attacks-germany.html)
+
+Facebook an all other social media need to be held accountable. The need to be treated as any other media (newspapers, TV, …) and be regulated like utilities. This needs to be our priority as this is going to influence society in a very negative way.
+There is **no point in suggesting techncal solutions** like European Autonomous Data Network or a European Social Media Platform instead of political solutions. I regard it even counter productive as it prevents political solutions with a vague hope of something in a distant future.
+
+In view of the continuing negative influence of most of the social networks, the surveillance capitalism and the growing surveillance by governments we **need to stress user rights, consumer protection, regulation of the tech industry and enforceabilty of rights and rules**. This draft does by far not meet the requirements.
+
++++
