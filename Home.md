@@ -13,7 +13,7 @@ ID + Link | Content | Original Source
 [F3](https://github.com/kmccurdy/techdsc/wiki/F3-Miguel_I-August-28-&-30,-2018-condensed) | Proposal: European Education Digital Platform from Miguel_I | [DiEM25 Forum](https://discuss.diem25.org/t/proposal-european-education-digital-platform/15029)
 [F4](https://github.com/kmccurdy/techdsc/wiki/F4-EdgarH-September-2,3,-2018-condensed)| General Feedback from EdgarH | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/24)
 [F5](https://github.com/kmccurdy/techdsc/wiki/F5-C1983-September-3,-2018-condensed) | General Feedback from C1983 | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/27)
-[F6](https://github.com/kmccurdy/techdsc/wiki/F6-Peter_K2-September-4,-2018)| General Feedback from Peter_K2 | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/38)
+[F6](https://github.com/kmccurdy/techdsc/wiki/F6-Peter_K2-September-4,-2018-and-answer-from-diego.svq)| General Feedback from Peter_K2 | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/38)
 
 # Proposals
 
