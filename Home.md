@@ -18,10 +18,11 @@ ID + Link | Content | Original Source
 [F8](https://github.com/kmccurdy/techdsc/wiki/F8-bogdang-September-11,-2018) | General Feedback from bogdang | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/52) 
 [F9](https://github.com/kmccurdy/techdsc/wiki/F9-Link-Collection-from-the-Wire-Chats-tech1dsc-and-Policy-Paper-Team) | Link Collection from the Wire Chats | Wire
 [F10](https://github.com/kmccurdy/techdsc/wiki/F10-e-mail-by-Stefan_S3) | e-mail Feedback from Stefan_S3 | e-mail [PDF](https://subliminalcloud.realvinylz.net/index.php/s/K7dpTqlzMfSgKDk)
+[F11](https://github.com/kmccurdy/techdsc/wiki/F11-e-mail-by-Patricia-S.) | e-mail Feedback from Patricia S. | e-mail [docx](https://subliminalcloud.realvinylz.net/index.php/s/6MovXphbPD3yhwh)
 # Proposals
-[F11](https://github.com/kmccurdy/techdsc/wiki/F11-e-mail-by-Patricia-S.) 
 
-ID + Link | Title | Date | Submitter | Used in chapter of green paper | e-mail Feedback from Patricia S. | e-mail [docx](https://subliminalcloud.realvinylz.net/index.php/s/6MovXphbPD3yhwh)
+
+ID + Link | Title | Date | Submitter | Used in chapter of green paper 
 --- | --- | --- | --- | ---
 [P1](https://github.com/kmccurdy/techdsc/wiki/P1-Suggestion-for-a-European-Progressive-Media-Fund) | Suggestion for a European Progressive Media Fund | 23.06.2018 | Claudio Agosti, thematic DSC democratic technologies
 [P2](https://github.com/kmccurdy/techdsc/wiki/P2-Input-DSC-Vienna1) | Input DSC Vienna1 | 28.06.2018 | DSC Vienna1
