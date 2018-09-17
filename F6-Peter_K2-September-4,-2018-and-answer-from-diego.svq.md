@@ -14,7 +14,7 @@ It would be a good idea, to restrict advertising on these channels, if
     
 +++
 
-Answers Diego.svq
+### Answers Diego.svq
 
 2.We have the chance of having “class actions” in the EU related to a number of issues, specifically for data protection (thanks to Art.80 GDPR) IF Member States establish a law allowing that (it is a possibility, not a mandatory requirement of the Regulation). **I agree we should push for a general rule allowing for class actions**, but this one for data protection issues is a very concrete one we could (and should!!) win if we push at member state levels.
 
