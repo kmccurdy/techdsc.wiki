@@ -1,4 +1,4 @@
-Joren_D
+### Joren_D
 
 I like the idea of “commonalising” action against platforms, but I’m not sure a purely legalese procedural approach like **class actions** (certainly not the US kind) is necessarily the most appropriate.
 
