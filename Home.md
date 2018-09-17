@@ -17,7 +17,7 @@ ID + Link | Content | Original Source
 [F7](https://github.com/kmccurdy/techdsc/wiki/F7-diego.svq-Joren_D-Kate_M-September-6,-2018-compiled) | Discussion about Data Union, Class Action and Collective Redress by Joren, Diego and Kate | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/40)
 [F8](https://github.com/kmccurdy/techdsc/wiki/F8-bogdang-September-11,-2018) | General Feedback from bogdang | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/52) 
 [F9](https://github.com/kmccurdy/techdsc/wiki/F9-Link-Collection-from-the-Wire-Chats-tech1dsc-and-Policy-Paper-Team) | Link Collection from the Wire Chats | Wire
-
+[F10](https://github.com/kmccurdy/techdsc/wiki/F10-e-mail-by-Stefan_S3) | e-mail Feedback fromStefan_S3 | e-mail [PDF](https://subliminalcloud.realvinylz.net/index.php/s/K7dpTqlzMfSgKDk)
 # Proposals
 
 ID + Link | Title | Date | Submitter | Used in chapter of green paper
