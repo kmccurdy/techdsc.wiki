@@ -14,6 +14,7 @@ ID + Link | Content | Original Source
 [F4](https://github.com/kmccurdy/techdsc/wiki/F4-EdgarH-September-2,3,-2018-condensed)| General Feedback from EdgarH | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/24)
 [F5](https://github.com/kmccurdy/techdsc/wiki/F5-C1983-September-3,-2018-condensed) | General Feedback from C1983 | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/27)
 [F6](https://github.com/kmccurdy/techdsc/wiki/F6-Peter_K2-September-4,-2018-and-answer-from-diego.svq)| General Feedback from Peter_K2 and comments from diego.svq | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/38)
+[F7]() | Discussion about Data Union, Class Action and Collective Redress by Joren, Diego and Kate | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/40)
 
 # Proposals
 
