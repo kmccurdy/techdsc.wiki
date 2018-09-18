@@ -24,6 +24,7 @@ ID + Link | Content | Original Source
 [F14](https://github.com/kmccurdy/techdsc/wiki/F14-Tom-C) | e-mail Feedback from Tom C | e-mail
 [F15](https://github.com/kmccurdy/techdsc/wiki/F15-Andre) | e-mail Feedback from Andre | e-mail
 [F16](http://mattermost.diem25-connect.eu/files/8btq59uiziyidn41jjfsn43rry/public?h=Hs9gxV_TLU2mtsi_KQB--Ml5zvzRMIks3iZD9sqLUDM) | Corrections within the Green Paper Christian | e-mail
+[F17](https://github.com/kmccurdy/techdsc/wiki/F17-Proposal-Technology-and-Society-Education-Platform-Miguel) | Proposal Technology and Society Education Platform | e-mail
 # Proposals
 
 
