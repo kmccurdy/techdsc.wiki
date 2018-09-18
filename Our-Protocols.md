@@ -664,5 +664,5 @@ Timeline : 
  Homework: 
   - Testing hypothes.is for Feedback 
   - Do the ES feedback / amendment for next week 
-
+  - Kate to contact TechDSC organizers (Bogdan + Christian) about organizing zoom call with techDSC before Oct 15
 
