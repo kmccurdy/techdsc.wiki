@@ -658,6 +658,9 @@ Timeline : 
   - medium-term: encourage collective representation e.g. through legislation enforcing data unions
   - long-term: build technological alternatives to support a technological commonwealth
 
+- incorporate automation + labor -> connections to other pillar (UCD, job guarantee)
+- summarize feedback points by topic
+
  Homework: 
   - Testing hypothes.is for Feedback 
   - Do the ES feedback / amendment for next week 
