@@ -10,6 +10,8 @@
 
 * [Why Technology Favors Tyranny](https://www.theatlantic.com/magazine/archive/2018/10/yuval-noah-harari-technology-tyranny/568330)
 
+* [Facebook users unite! 'Data Labour Union' launches in Netherlands](https://www.reuters.com/article/us-netherlands-tech-data-labour-union/facebook-users-unite-data-labour-union-launches-in-netherlands-idUSKCN1IO2M3)
+
 * [Joseph Stiglitz on artificial intelligence](https://www.theguardian.com/technology/2018/sep/08/joseph-stiglitz-on-artificial-intelligence-were-going-towards-a-more-divided-society)
 
 * [Book: The Future of Employment](https://www.oxfordmartin.ox.ac.uk/downloads/academic/The_Future_of_Employment.pdf)
