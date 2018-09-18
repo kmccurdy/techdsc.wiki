@@ -21,6 +21,9 @@ ID + Link | Content | Original Source
 [F11](https://github.com/kmccurdy/techdsc/wiki/F11-e-mail-by-Patricia-S.) | e-mail Feedback from Patricia S. | e-mail [docx](https://subliminalcloud.realvinylz.net/index.php/s/6MovXphbPD3yhwh)
 [F12](https://github.com/kmccurdy/techdsc/wiki/F12-e-mail-by-Benjamin-K.) | e-mail Feedback from Benjamin K. | e-mail
 [F13](https://github.com/kmccurdy/techdsc/wiki/F13-Peter-K-via-Email) | e-mail Feedback from Peter K. | e-mail
+[F14](https://github.com/kmccurdy/techdsc/wiki/F14-Tom-C) | e-mail Feedback from Tom C | e-mail
+[F15](https://github.com/kmccurdy/techdsc/wiki/F15-Andre) | e-mail Feedback from Andre | e-mail
+[F16](http://mattermost.diem25-connect.eu/files/8btq59uiziyidn41jjfsn43rry/public?h=Hs9gxV_TLU2mtsi_KQB--Ml5zvzRMIks3iZD9sqLUDM) | Corrections within the Green Paper Christian | e-mail
 # Proposals
 
 
