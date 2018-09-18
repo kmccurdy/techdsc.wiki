@@ -649,6 +649,17 @@ Timeline : 
   - Publication of 3rd Green Paper: January 15st         
   - Opening of the vote: February 1st 
 
+- Joren on legal framework - need for legal articulation of collective interest: e.g. force Facebook to negotiate with data unions
+  - on ownership: IP - ownership less relevant than the right to use
+  - data is a non-rivalrous good
+
+- framework: toward a technological commonwealth
+  - short-term: cut down tech monopolies
+  - medium-term: encourage collective representation e.g. through legislation enforcing data unions
+  - long-term: build technological alternatives to support a technological commonwealth
+
  Homework: 
   - Testing hypothes.is for Feedback 
   - Do the ES feedback / amendment for next week 
+
+
