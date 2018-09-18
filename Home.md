@@ -20,7 +20,7 @@ ID + Link | Content | Original Source
 [F10](https://github.com/kmccurdy/techdsc/wiki/F10-e-mail-by-Stefan_S3) | e-mail Feedback from Stefan_S3 | e-mail [PDF](https://subliminalcloud.realvinylz.net/index.php/s/K7dpTqlzMfSgKDk)
 [F11](https://github.com/kmccurdy/techdsc/wiki/F11-e-mail-by-Patricia-S.) | e-mail Feedback from Patricia S. | e-mail [docx](https://subliminalcloud.realvinylz.net/index.php/s/6MovXphbPD3yhwh)
 [F12](https://github.com/kmccurdy/techdsc/wiki/F12-e-mail-by-Benjamin-K.) | e-mail Feedback from Benjamin K. | e-mail
-[F13](https://github.com/kmccurdy/techdsc/wiki/F13-Peter-K-via-Email) | e-mail Feedback from Peter K. | e-mail
+[F13](https://github.com/kmccurdy/techdsc/wiki/F13-Peter-K-via-Email) | e-mail Feedback from Peter K. (see also F6](https://github.com/kmccurdy/techdsc/wiki/F6-Peter_K2-September-4,-2018-and-answer-from-diego.svq)  | e-mail
 [F14](https://github.com/kmccurdy/techdsc/wiki/F14-Tom-C) | e-mail Feedback from Tom C | e-mail
 [F15](https://github.com/kmccurdy/techdsc/wiki/F15-Andre) | e-mail Feedback from Andre | e-mail
 [F16](http://mattermost.diem25-connect.eu/files/8btq59uiziyidn41jjfsn43rry/public?h=Hs9gxV_TLU2mtsi_KQB--Ml5zvzRMIks3iZD9sqLUDM) | Corrections within the Green Paper Christian | e-mail
