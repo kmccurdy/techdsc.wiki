@@ -20,6 +20,7 @@ ID + Link | Content | Original Source
 [F10](https://github.com/kmccurdy/techdsc/wiki/F10-e-mail-by-Stefan_S3) | e-mail Feedback from Stefan_S3 | e-mail [PDF](https://subliminalcloud.realvinylz.net/index.php/s/K7dpTqlzMfSgKDk)
 [F11](https://github.com/kmccurdy/techdsc/wiki/F11-e-mail-by-Patricia-S.) | e-mail Feedback from Patricia S. | e-mail [docx](https://subliminalcloud.realvinylz.net/index.php/s/6MovXphbPD3yhwh)
 [F12](https://github.com/kmccurdy/techdsc/wiki/F12-e-mail-by-Benjamin-K.) | e-mail Feedback from Benjamin K. | e-mail
+[F13](https://github.com/kmccurdy/techdsc/wiki/F13-Peter-K-via-Email) | e-mail Feedback from Peter K. | e-mail
 # Proposals
 
 
