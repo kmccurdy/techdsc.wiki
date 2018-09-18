@@ -635,3 +635,20 @@ actions:
   - everyone read the IPPR paper!
 
 HOMEWORK  CHECK OUT: IPPR Institute for Progressive Policy Research  - Digital Commonwealth (Re_invent Anti Monopoly Rights, Regulation, Build Digital Infrastructures as a Collective Good)  - Resume of all One Pagers (David)  - Resume of Short Term Goals / Goals for ES (all of us)  - Copy the feedback from Forum and e-Mail in the github Wiki (Christoph, David)  END HOMEWORK
+
+## Tues Sept 18 
+
+Participants: David, Christoph, Kate, Joren
+
+From David (sub_guy) to Everyone: (03:16 PM)
+ 
+Timeline :        
+  - Comments to 1st Green Paper: until October 15st         
+  - Publication of 2nd Green Paper: October 31st         
+  - Comments to 2nd Green Paper: until November 30th         
+  - Publication of 3rd Green Paper: January 15st         
+  - Opening of the vote: February 1st 
+
+ Homework: 
+  - Testing hypothes.is for Feedback 
+  - Do the ES feedback / amendment for next week 
