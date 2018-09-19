@@ -16,7 +16,7 @@ In addition, that legislation would force the platforms to negotiate, and make t
 
 ### diego.svq
 
-Ok, regarding negotiating terms and conditions you might be right. I am not sure how that legal standing would work in the “private courts” of corporations, but the point is a good one. **In any case I still think that, were associations to be allowed to represent individuals in legal and non-legal cases, we are more likely to win in legal cases that fight for “legal standing” when trying to negotiate legal conditions of private tyrannies such as corporations. **
+Ok, regarding negotiating terms and conditions you might be right. I am not sure how that legal standing would work in the “private courts” of corporations, but the point is a good one. **In any case I still think that, were associations to be allowed to represent individuals in legal and non-legal cases, we are more likely to win in legal cases that fight for “legal standing” when trying to negotiate legal conditions of private tyrannies such as corporations.** 
 
 ### Joren_D
 
