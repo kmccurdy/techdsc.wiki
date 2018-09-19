@@ -24,7 +24,7 @@ ID + Link | Content | Original Source | Topics Included
 [F14](https://github.com/kmccurdy/techdsc/wiki/F14-Tom-C) | e-mail Feedback from Tom C | e-mail | European Save Network Fund vs. Reforming Existing Funding Structures, European Social Media Platform, Involvement of Tech Workers (Lucas Plan), Platform Cooperatives, Ethical Education for Data Scientists (Professionals)
 [F15](https://github.com/kmccurdy/techdsc/wiki/F15-Andre) | e-mail Feedback from Andre | e-mail | European Open Source Strategy, Remark on not to confuse Copyright and Patent Issues, Define the Features of "Technological Sovereignty"
 [F16](http://mattermost.diem25-connect.eu/files/8btq59uiziyidn41jjfsn43rry/public?h=Hs9gxV_TLU2mtsi_KQB--Ml5zvzRMIks3iZD9sqLUDM) | Corrections within the Green Paper Christian | e-mail
-[F17](https://github.com/kmccurdy/techdsc/wiki/F17-Proposal-Technology-and-Society-Education-Platform-Miguel) | Proposal Technology and Society Education Platform | e-mail
+[F17](https://github.com/kmccurdy/techdsc/wiki/F17-Proposal-Technology-and-Society-Education-Platform-Miguel) | Proposal Technology and Society Education Platform | e-mail | European Culture and Education Digital Platform (see also [F3](https://github.com/kmccurdy/techdsc/wiki/F3-Miguel_I-August-28-&-30,-2018-condensed))
 # Proposals
 
 
