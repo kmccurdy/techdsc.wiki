@@ -33,14 +33,14 @@ A participatory funding platform in all EU languages should allocate a third (=3
 ### My feedback on the one hand consists of the excerption of this summary, what I believe what are the most important issues.
 
 Especially I want to stress the importance of
-• „privacy-by-design“
-• Only open source software for all public institutions (governments, public health insurances, schools an universities, and so on)
-• innovations made by Artificial Intelligence have to be common
-• establishing a research institute „Labor intelligence“, to assess outcome of AI regarding humanistic goals, or maybe better „Life&Labor Intelligence“, because Technology can take away the burden of labor from our lifes. But AI can also be a threat to human species.
-• (paid) education for young and old for Technology (STEM: science, technology, engineering, mathematics),
-• Data as labor, with taking into account the research of the „Life&Labor intelligence institute“ which data has to be out of scope because of interfering with human dignity
-• Investigating a participatory funding platform by a paid body of several thousand EU citizens, drawn by lot (but pay attention: if 30.000 citizens decide about 30 billion €, one vote will be worth one million Euros – even if nobody is corrupt, there will be a huge amount of lobbying and campaigning only for those 30.000 people, and they are not used to this lobbying
-• My opinion: One additional solution for the democratic process should be the Swiss model of direct democracy and of referenda, see e.g. Wikipedia: Voting_in_Switzerland. This is a well known and established model.
+*  „privacy-by-design“
+*  Only open source software for all public institutions (governments, public health insurances, schools an universities, and so on)
+*  innovations made by Artificial Intelligence have to be common
+*  establishing a research institute „Labor intelligence“, to assess outcome of AI regarding humanistic goals, or maybe better „Life&Labor Intelligence“, because Technology can take away the burden of labor from our lifes. But AI can also be a threat to human species.
+*  (paid) education for young and old for Technology (STEM: science, technology, engineering, mathematics),
+*  Data as labor, with taking into account the research of the „Life&Labor intelligence institute“ which data has to be out of scope because of interfering with human dignity
+*  Investigating a participatory funding platform by a paid body of several thousand EU citizens, drawn by lot (but pay attention: if 30.000 citizens decide about 30 billion €, one vote will be worth one million Euros – even if nobody is corrupt, there will be a huge amount of lobbying and campaigning only for those 30.000 people, and they are not used to this lobbying
+*  My opinion: One additional solution for the democratic process should be the Swiss model of direct democracy and of referenda, see e.g. Wikipedia: Voting_in_Switzerland. This is a well known and established model.
 
 +++ 
 
