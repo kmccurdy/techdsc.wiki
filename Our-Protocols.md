@@ -666,3 +666,35 @@ Timeline : 
   - Do the ES feedback / amendment for next week 
   - Kate to contact TechDSC organizers (Bogdan + Christian) about organizing zoom call with techDSC before Oct 15
 
+## Tues Sept 25
+
+Participants: David, Christoph, Kate, Joren
+
+- European Spring
+  - David to submit 3-pager - input until Thursday
+  - Christoph to send input on European Innovation Fund as well 
+  - we all 4 sign doc as tech pillar authors 
+- David: summarize netzpolitik
+  - EDAN - core idea in narrative / paper, specs in appendix
+  - tech is the 'operating system' of society - book on digital capitalism - platform in core utilities (e.g. energy); good for narrative
+    - Joren: need to raise profile within Diem
+    - Kate: accumulation of wealth and power - biggest companies in the world right now are tech
+    - tech || energy metaphor - also points to democratizing successes, e.g. municipal power grids
+    - technology as driver, core idea in Marx
+    - David Graeber, bullshit jobs
+- paper: need a common narrative to return to
+  - Christoph: circulated sheet with 3 ideas
+  - Joren: importance of tech - need to formulate properly - also need to connect to other themes/pillars: show that impact of technology on other pillars is a key consideration
+    - possibly of body analogy, e.g. finance as bloodstream - tech as backbone / skeleton? the nervous system?
+  - Christoph in chat: Diem goal => Democratise the EU 
+    => Technology (with economy and politics) a fundamental part of "operating system" of society 
+    => to democratise EU you need to democratise tech as well 
+    => and tech (as operating system) can also help us democratise the economy and politics 
+
+action items:
+  - David - possible one-pager narrative summary?
+  - Kate to follow up techDSC 
+  - Thurs 17 - interview with journalist
+  - techDSC zoom - we pre-prepare
+  - tentative (if no one does DSC): Tues at 4 next week
+  - everyone go do some metaphor design!
