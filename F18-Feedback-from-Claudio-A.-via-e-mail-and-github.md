@@ -14,5 +14,5 @@ what I would add as short-term measure
 
 Diem25, as cross-national European movement, can use the GDPR for two goals:
 
-    compel companies (data processor and data controller), with respect to the law. Create initiatives of collective monitoring, which enables the citizen in exerting their rights, and community clearly to the companies why is essential to comply. Claim this success as a European success, and whenever, a data protection authority publishes anything, use it as a cross-European success.
-    educate the citizen (data subject) on why there rights matter, and why this is a success we can benefit only because EU is strong together.
+1. compel companies (data processor and data controller), with respect to the law. Create initiatives of collective monitoring, which enables the citizen in exerting their rights, and community clearly to the companies why is essential to comply. Claim this success as a European success, and whenever, a data protection authority publishes anything, use it as a cross-European success.
+2.educate the citizen (data subject) on why there rights matter, and why this is a success we can benefit only because EU is strong together.
