@@ -8,7 +8,7 @@ Welcome to the techdsc wiki!
 # Feedback to v1
 ID + Link | Content | Original Source | Topics Included
 --- | --- | --- | ---
-[F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-27,-30-September-3,4-condensed) | General Feeback from Peter F. Mayer | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/3) | European Autonomous Data Network, Platform Economy, European Social Media Platform, User Rights, Consumer Protection, Regulation of Tech Industry, Enforecability of Rights
+[F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-27,-30-September-3,4-condensed) | General Feeback from Peter F. M. | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/3) | European Autonomous Data Network, Platform Economy, European Social Media Platform, User Rights, Consumer Protection, Regulation of Tech Industry, Enforecability of Rights
 [F2](https://github.com/kmccurdy/techdsc/wiki/F2-N%C3%ADall-August-22,-2018-condensed) | Feedback on Platform / Two-Sided Markets from Níall | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/8) | Platform Economy
 [F3](https://github.com/kmccurdy/techdsc/wiki/F3-Miguel_I-August-28-&-30,-2018-condensed) | Proposal: European Education Digital Platform from Miguel_I | [DiEM25 Forum](https://discuss.diem25.org/t/proposal-european-education-digital-platform/15029) | European Culture and Education Digital Platform
 [F4](https://github.com/kmccurdy/techdsc/wiki/F4-EdgarH-September-2,3,-2018-condensed)| General Feedback from EdgarH | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/24) | Privacy by Design, Free and Open Source Software, "AI Commons", Democratisation of AI, Education, Data as Labour, Participatory Funding Platform, Remarks on Introduction
@@ -26,6 +26,7 @@ ID + Link | Content | Original Source | Topics Included
 [F16](http://mattermost.diem25-connect.eu/files/8btq59uiziyidn41jjfsn43rry/public?h=Hs9gxV_TLU2mtsi_KQB--Ml5zvzRMIks3iZD9sqLUDM) | Corrections within the Green Paper Christian | e-mail
 [F17](https://github.com/kmccurdy/techdsc/wiki/F17-Proposal-Technology-and-Society-Education-Platform-Miguel) | Proposal Technology and Society Education Platform | e-mail | European Culture and Education Digital Platform (see also [F3](https://github.com/kmccurdy/techdsc/wiki/F3-Miguel_I-August-28-&-30,-2018-condensed))
 [F18](https://github.com/kmccurdy/techdsc/wiki/F18-Feedback-from-Claudio-A.-via-e-mail-and-github)| Feedback from Claudio A. | e-mail/github | [Introduction & Chapter 2](https://github.com/kmccurdy/techdsc/issues/9), [Chapter 3](https://github.com/kmccurdy/techdsc/issues/11)
+[F19]() | General Feeback from Martin_S | |[DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/57)
 # Proposals
 
 
