@@ -41,19 +41,16 @@ I tend to agree with Peter **(see forum post)** here : the proposal must first a
 ### Hence the regulatory approach is not in contradiction with the funding and construction of an alternative, it is in many ways a sine qua non condition for it. 
 ### It is also a way to educate and mobilize end user around these issues, and hopefully advance the idea that a viable alternative model exists that will still create growth and jobs, but not at the expanse of democratic life.
 
-    The EU-K collect fine from Google, Facebook … .
 
-    But the money goes in the normal EU budget. I would say, the money should go in the budget of a central department for data protection to strengthen the control over this firms
+While I think this is an excellent idea (**to collect fines from fb and google and give it to a central department for data protection**, I don’t think it is enough as I stated earlier. We should also found radical alternatives to the current model, in order to spearhead change, as per the workings of the European New Deals (European Investment Found).
 
-While I think this is an excellent idea, I don’t think it is enough as I stated earlier. We should also found radical alternatives to the current model, in order to spearhead change, as per the workings of the European New Deals (European Investment Found).
-
-On that note, the wording of $103 of the greenpaper “Public funding of open source software can be envisaged.” is very weak. $83 and 84 go further, but they open new questions, as is discussed bellow.
+### On that note, the wording of $103 of the greenpaper “Public funding of open source software can be envisaged.” is very weak. $83 and 84 go further, but they open new questions, as is discussed bellow.
 
 &gt; $83) In practical terms, this means that content created by public funds, such as scientific research, should be, by default, available under systems like the most permissive creative commons licenses.
 
 &gt; $84) Any software code whose development is funded by public money should be made available under Free and Open Software licenses.
 
-The idea would be:
+### The idea would be:
 
 1) That all publicly funded research should result in work under CC or Free software licenses. There is work to be done here to specify here which licenses we are talking about.
 
