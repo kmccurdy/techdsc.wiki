@@ -36,7 +36,9 @@ Maybe I should mention now that I believe the scope chosen for the pillar “tec
 It could be even applied to promote cooperative enterprises themselves (in fact, in a way, it already is, SCOPs and SCICs, 2 models for cooperatives, that receive fiscal advantages in France. The problem is, large multinationals have even larger fiscal advantages, intended or not. Which bring us back to the first part of the “virtuous circle”, **enforceable rules, without which nothing is possible.**
 
 
-I tend to agree with Peter **(see forum post)** here : the proposal must first aim at leveling the playing field. « ethical » or «democratic», free software alternatives have no chance as long as it is more «efficient» to screw the user (because it brings money back, hence accelerates development, and «improves», or rather grows, the service the user has access too). **Hence the regulatory approach is not in contradiction with the funding and construction of an alternative, it is in many ways a sine qua non condition for it**. 
+I tend to agree with Peter **(see forum post)** here : the proposal must first aim at leveling the playing field. « ethical » or «democratic», free software alternatives have no chance as long as it is more «efficient» to screw the user (because it brings money back, hence accelerates development, and «improves», or rather grows, the service the user has access too). 
+
+### Hence the regulatory approach is not in contradiction with the funding and construction of an alternative, it is in many ways a sine qua non condition for it. 
 ### It is also a way to educate and mobilize end user around these issues, and hopefully advance the idea that a viable alternative model exists that will still create growth and jobs, but not at the expanse of democratic life.
 
     The EU-K collect fine from Google, Facebook … .
