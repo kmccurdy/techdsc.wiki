@@ -23,3 +23,5 @@
 * [Response to the IPPR report](https://newsocialist.org.uk/tackling-the-platforms/)
 
 * [Facebook users unite! 'Data Labour Union' launches in Netherlands](https://www.reuters.com/article/us-netherlands-tech-data-labour-union/facebook-users-unite-data-labour-union-launches-in-netherlands-idUSKCN1IO2M3)
+
+* [Digitalisierung und Internet – neue Form des Imperialismus](https://tkp.at/2018/10/08/digitalisierung-und-internet-neue-form-des-imperialismus/)
