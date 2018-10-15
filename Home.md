@@ -27,6 +27,8 @@ ID + Link | Content | Original Source | Topics Included
 [F17](https://github.com/kmccurdy/techdsc/wiki/F17-Proposal-Technology-and-Society-Education-Platform-Miguel) | Proposal Technology and Society Education Platform | e-mail | European Culture and Education Digital Platform (see also [F3](https://github.com/kmccurdy/techdsc/wiki/F3-Miguel_I-August-28-&-30,-2018-condensed))
 [F18](https://github.com/kmccurdy/techdsc/wiki/F18-Feedback-from-Claudio-A.-via-e-mail-and-github)| Feedback from Claudio A. | e-mail/github | [Introduction & Chapter 2](https://github.com/kmccurdy/techdsc/issues/9), [Chapter 3](https://github.com/kmccurdy/techdsc/issues/11)
 [F19](https://github.com/kmccurdy/techdsc/wiki/F19-Martin_S-Feedback-September-30) | General Feeback from Martin_S | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/57) | General Comments on the Structure of the Paper, EADN, Public Funding of Open Software, Commons, Patents, Class Action
+[F20](https://github.com/kmccurdy/techdsc/wiki/F20-Input-quotes-from-Kate-(Nick-Srnicek---Platform-Capitalism)) | Reading Input from Kate (Nick Srnicek - Platform Capitalism) | e-mail | Platform Capitalism, Two-Sided Markets
+
 # Proposals
 
 
