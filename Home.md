@@ -29,6 +29,8 @@ ID + Link | Content | Original Source | Topics Included | Processed
 [F19](https://github.com/kmccurdy/techdsc/wiki/F19-Martin_S-Feedback-September-30) | General Feeback from Martin_S | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-no-1-feedback-forum/14821/57) | General Comments on the Structure of the Paper, EADN, Public Funding of Open Software, Commons, Patents, Class Action | sub_guy
 [F20](https://github.com/kmccurdy/techdsc/wiki/F20-Input-quotes-from-Kate-(Nick-Srnicek---Platform-Capitalism)) | Reading Input from Kate (Nick Srnicek - Platform Capitalism) | e-mail | Platform Capitalism, Two-Sided Markets
 
+[F21](https://github.com/kmccurdy/techdsc/wiki/F21-Feedback-from-Andr%C3%A9-Rebentisch) | Feedback from André R. | e-mail |
+
 # Proposals
 
 
