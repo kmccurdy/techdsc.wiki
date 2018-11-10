@@ -10,3 +10,4 @@ biggest open questions / topics for me at the moment (with some commentary):
 * FLOSS ecosystem: need for sustainability - funding for maintenance, security audits... 
   * related: proposals for FLOSS + innovation, e.g. release / buy-up
   * related: mechanisms for auditing in algorithmic accountability
+* military: ban autonomous weapons? a la [Stop Killer Robots](https://www.stopkillerrobots.org/)
