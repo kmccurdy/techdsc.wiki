@@ -27,3 +27,7 @@
 * [Digitalisierung und Internet – neue Form des Imperialismus](https://tkp.at/2018/10/08/digitalisierung-und-internet-neue-form-des-imperialismus/)
 
 * [The Automation Charade](https://logicmag.io/05-the-automation-charade/)
+
+* [Data feminism](https://bookbook.pubpub.org/data-feminism)
+
+* [Redecentralize](https://redecentralize.org/) and [resource list for the alternative internet](https://github.com/redecentralize/alternative-internet)
