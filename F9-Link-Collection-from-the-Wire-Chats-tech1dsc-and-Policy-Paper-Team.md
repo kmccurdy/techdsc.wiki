@@ -31,3 +31,5 @@
 * [Data feminism](https://bookbook.pubpub.org/data-feminism)
 
 * [Redecentralize](https://redecentralize.org/) and [resource list for the alternative internet](https://github.com/redecentralize/alternative-internet)
+
+* [Current Affairs - What you have to fear from artificial intelligence](https://www.currentaffairs.org/2018/11/what-you-have-to-fear-from-artificial-intelligence)
