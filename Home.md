@@ -5,6 +5,16 @@ Welcome to the techdsc wiki!
 * [Protocols from previous meetings](https://github.com/kmccurdy/techdsc/wiki/Our-Protocols)
 * [Notes on touchpoints with other pillars](https://github.com/kmccurdy/techdsc/wiki/Notes-on-Potential-Touchpoints-with-Other-Pillars)
 
+# Feedback to v2
+ID + Link | Content | Original Source | Topics Included | Processed
+--- | --- | --- | --- | --- 
+[F1](https://github.com/kmccurdy/techdsc/wiki/F1---Peter-F.-Mayer---August-22,-27,-30-September-3,4-condensed) | General Feeback from Peter F. M. | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/12?u=subliminal_kid) | Comment Regarding Surveillance Capitalism | 
+
+
+
+
+
+
 # Feedback to v1
 ID + Link | Content | Original Source | Topics Included | Processed
 --- | --- | --- | --- | --- 
