@@ -8,7 +8,7 @@ Welcome to the techdsc wiki!
 # Feedback to v2
 ID + Link | Content | Original Source | Topics Included | Processed
 --- | --- | --- | --- | --- 
-[FF1](https://github.com/kmccurdy/techdsc/wiki/FF1---Feedback-from-Megan-GS) | Feeback from Peter G.S. | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/12?u=subliminal_kid) | Comment Regarding Surveillance Capitalism | 
+[FF1](https://github.com/kmccurdy/techdsc/wiki/FF1---Feedback-from-Megan-GS) | Feeback from Megan G.S. | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/12?u=subliminal_kid) | Comment Regarding Surveillance Capitalism | 
 
 
 
