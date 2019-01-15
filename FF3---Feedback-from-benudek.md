@@ -99,4 +99,9 @@ Or we take article 126 to start with the positive
 
 —> I suggest to find a good English translation for ‘Mündigkeit’ - maybe sovereignty?
 
-+++
+**+++**
+
+A link:
+https://ec.europa.eu/digital-single-market/en/news/coordinated-plan-artificial-intelligence
+
+**+++**
