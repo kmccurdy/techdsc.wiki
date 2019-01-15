@@ -10,7 +10,7 @@ ID + Link | Content | Original Source | Topics Included | Processed
 --- | --- | --- | --- | --- 
 [FF1](https://github.com/kmccurdy/techdsc/wiki/FF1---Feedback-from-Megan-GS) | Feeback from Megan G.S. | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/12) | Comment Regarding Surveillance Capitalism | 
 [FF2](https://github.com/kmccurdy/techdsc/wiki/FF2---Feedback-from-Carlo-vL) | Feeback from Carlo vL | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/19) | Comment Regarding Preambel | 
-[FF3](https://github.com/kmccurdy/techdsc/wiki/FF3---Feedback-from-benudek)| Feeback from benudek | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/21?u=subliminal_kid) and e-mail
+[FF3](https://github.com/kmccurdy/techdsc/wiki/FF3---Feedback-from-benudek)| Feeback from benudek | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/21?u=subliminal_kid) and e-mail | Detailed Feedback on Chapters 0-3, Suggestion of another topic (Technology and Financial Markets)
 
 
 
