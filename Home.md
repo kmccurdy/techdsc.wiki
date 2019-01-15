@@ -14,7 +14,7 @@ ID + Link | Content | Original Source | Topics Included | Processed
 [FF4](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/25) | Link from friboh | [Link](https://medium.com/@AINowInstitute/after-a-year-of-tech-scandals-our-10-recommendations-for-ai-95b3b2c5e5) | Accountability frameworks for AI
 [FF5](https://github.com/kmccurdy/techdsc/wiki/FF5---Feedback-from-C.) | e-mail from a certain C. | e-mail  | Details on some chapters
 [FF6](https://github.com/kmccurdy/techdsc/wiki/FF6---Feedback-from-Diego-N.) | e-mail from Diego Naranjo | e-mail  | Remarks to Chapter 1&2
-
+[FF7] | e-mail from Femi  | e-mail | Amendement Hardware Obsolescence
 
 
 
