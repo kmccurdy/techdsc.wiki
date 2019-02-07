@@ -86,6 +86,9 @@ I wonder if it would be more optimistic to have the 1st chapter on the potential
 
 **This might change next month, is it good for a basic text focussing on the big picture?**
 
+**subguy changes to "The e-Privacy Regulation is meant to be the main framework to protect online communication. We will make sure that in the final version privacy, data protection and other fundamental rights are fully respected.**
+
+
 1.2.2 Mid-term measures 53) Enforce Platform Interoperability:
 
 —> We could mention that Telecommunication Providers are forced to open their network to smaller players and interoperate with each other so we can call each other. There is no reason whatsoever social networks should not be subject to the same policy
