@@ -79,6 +79,9 @@ I wonder if it would be more optimistic to have the 1st chapter on the potential
 
 ‘For Silicon Valley people are not citizens with rights, virtue and dignity but consumers to be manipulated by marketing and data points to be tracked and sold as commodities.’ Personally, I think this goes too far. I can also cite many positive behaviours, we should not demonise all for the escapades of google and facebook
 
+**subguy requested change to "In a standard usual Silicon Valley sales pitch ..."**
+
+
 1.2.1. ‘The e-Privacy Regulation is meant to be the main framework to protect online communication and is currently being “watered down” by the European Council. The current text will need thorough work to ensure that the privacy, data protection and other fundamental rights in the EU are fully respected.’
 
 **This might change next month, is it good for a basic text focussing on the big picture?**
