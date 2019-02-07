@@ -93,6 +93,8 @@ I wonder if it would be more optimistic to have the 1st chapter on the potential
 
 —> We could mention that Telecommunication Providers are forced to open their network to smaller players and interoperate with each other so we can call each other. There is no reason whatsoever social networks should not be subject to the same policy
 
+**subguy "Great remark! I'll put it in!"**
+
 2.3.2 105 ‘ Reform the Berne Convention, and make copyright subject to registration, and payment of a fee that increases with time.’
 
 **—> what is the Berne Convention?**
