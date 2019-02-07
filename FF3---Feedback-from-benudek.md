@@ -41,6 +41,7 @@ I specifically liked ‘DiEM25 guiding principles on Technology Policy’ This i
 Could we specify this? Its decided by parliaments or what are we referring here, some backrooms?
 
 (7) Sentence quote long, consider splitting up
+
 **subguy suggested a re-phrasing**
 
 (10) paragraph quite long
