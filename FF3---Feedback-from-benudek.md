@@ -34,7 +34,7 @@ I specifically liked ‘DiEM25 guiding principles on Technology Policy’ This i
 (5)
 
 ‘We are told about killer robots, we breath new pesticides, we anticipate automation of truck driving, cooking and many other professions. ‘ Sentence sounds a but vague : we are told of? Should we say AI poses a risk for warfare and arms race?
-** sub_guy suggested to delete that sentence **
+**sub_guy suggested to delete that sentence **
 
 (6) ‘We see how decisions on the choice of which technological development is prioritized are kept away from transparent and public debate. ‘
 
