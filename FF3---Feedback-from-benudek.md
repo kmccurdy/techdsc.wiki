@@ -67,6 +67,8 @@ I agree, but struggle to see the connection to technology
 
 ‘Formerly known as AI’ is this meant to be irony or sarcasm? Not sure that would fit such a text
 
+**subguy suggested change to "more commonly known as"**
+
 **Chapter 1**
 
 1.1. ‘What are the Issues’
