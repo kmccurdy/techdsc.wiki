@@ -56,6 +56,8 @@ The right to be offline should be a fundamental right. Going off the grid should
 
 - 138-139) Sounds anti-elitist. It is not inherently bad that experts are used, that separate executive bodies make decisions as long as they are transparent, accountable and elected democratically (my personal experience is the norwegian Arts Council, which I would argue if only left to political, popular, delegation would have generate lot less diversity of artistic results).
 
+**sub_guy added that suggestion**
+
 - 142) Is this patent or ownership?
 
 - 148) Less confrontational, to "contain the formation of monopolies"
