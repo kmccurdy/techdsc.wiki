@@ -4,6 +4,8 @@ I am sending a few comments below to the new draft (https://diem25.org/wp-conten
 
 - I would change "involuntarily extracted data" (p.11 and others) by "personal data misused in a way which is unknown to citizens" since the (personal) data is extracted voluntarily, but by others without you knowing why and how.
 
+**sub_guy: shortened to "personal data"**
+
 - In p.13 the paper demands a "and the creation of a European Data Protection Authority". There is already such an Authority. the European Data Protection Supervisor (EDPS), and the new European Data Protection Board (EDPB) which is the association of all national DPAs. It is unclear why we would need to create yet another institution.
 
 - Also in p. 13 the paper asks to "Use fines to fuel a Universal Basic Dividend". Fines are used by some DPAs to help funding their work, so by proposing this we are de-funding the same DPAs we want to reinforce in other parts of the text. Furthermore, I am not sure why fines from DPAs (and not from any other administrative organ) should be used for basic income.
