@@ -8,6 +8,8 @@ I am sending a few comments below to the new draft (https://diem25.org/wp-conten
 
 - In p.13 the paper demands a "and the creation of a European Data Protection Authority". There is already such an Authority. the European Data Protection Supervisor (EDPS), and the new European Data Protection Board (EDPB) which is the association of all national DPAs. It is unclear why we would need to create yet another institution.
 
+**sub_guy: changed that in the paper**
+
 - Also in p. 13 the paper asks to "Use fines to fuel a Universal Basic Dividend". Fines are used by some DPAs to help funding their work, so by proposing this we are de-funding the same DPAs we want to reinforce in other parts of the text. Furthermore, I am not sure why fines from DPAs (and not from any other administrative organ) should be used for basic income.
 
 - In p.14 the paper ask sfor the creation of Data Unions and one of the reasons is to create a "system of monetary or other compensation for users for the contributions they make to the platform". This objective is very dangerous to propose since it might lead to users giving away fundamental rights in exchange of some money (a very small amount, if the value of the data is calculated by what the individual data is worth, and not how that data is valuable in connexion with all the rest of the data processed by the company). I would suggest to delete that example.
