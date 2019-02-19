@@ -3,11 +3,17 @@
 39) "state or an affiliated malicious actor"
 -- still reads like the state is by definition malicious
 
+**sub_guy: Deleted**
+
 53) "... we demand to legally enforcable ..." -- legally enforcable OR to legally enforce
+
+**sub_guy: Changed**
 
 "will always led" -- lead
 
 "Madatary Cross-Plattform-Interorperability" -- mandatory cross-plattform-interoperability
+
+**sub_guy: Changed**
 
 57) "datasets of big player" -- big players
 
@@ -15,6 +21,8 @@
 
 85)
 what is "R and D"
+
+**sub_guy: Added Research and Development as an explanation**
 
 99)
 de facto
