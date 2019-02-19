@@ -2,7 +2,7 @@
 
 I would encourage use of source references in the text for concepts and terms, where applicable. For example, credit the term "Surveillance Capitalism" (Shoshana Rubhoff). I think only one reference is made to someone in the text (was it Zizek?). Perhaps showing transparency of thinking through sources could be a good symbolic counter-weight to the populist movements, left or right alike.
 
-**sub_guy: We chose to erase all references to authors in the text. Amongst other things most of our sources weren't scientific but rather links to opinion pieces or non-verified theoretic speculation. **
+**sub_guy: We chose to erase all references to authors in the text. Amongst other things most of our sources weren't scientific but rather links to opinion pieces or non-verified theoretic speculation.**
 
 My feeling is that there is some redundancy in the text, and that most sentences can contain fewer words. I would suggest a separate edit at the end which only focuses on eliminating redundancy.
 
