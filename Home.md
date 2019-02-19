@@ -12,7 +12,7 @@ ID + Link | Content | Original Source | Topics Included | Processed
 [FF2](https://github.com/kmccurdy/techdsc/wiki/FF2---Feedback-from-Carlo-vL) | Feeback from Carlo vL | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/19) | Comment Regarding Preambel | Resolved 
 [FF3](https://github.com/kmccurdy/techdsc/wiki/FF3---Feedback-from-benudek)| Feeback from benudek | [DiEM25 Forum](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/21) and e-mail | Detailed Feedback on Chapters 0-3, Suggestion of another topic (Technology and Financial Markets) | Mostly Resolved / Comments added to the Open Office Doc
 [FF4](https://discuss.diem25.org/t/green-paper-2nd-draft-feedback-forum/16760/25) | Link from friboh | [Link](https://medium.com/@AINowInstitute/after-a-year-of-tech-scandals-our-10-recommendations-for-ai-95b3b2c5e5) | Accountability frameworks for AI
-[FF5](https://github.com/kmccurdy/techdsc/wiki/FF5---Feedback-from-C.) | e-mail from a certain C. | e-mail  | Details on some chapters
+[FF5](https://github.com/kmccurdy/techdsc/wiki/FF5---Feedback-from-C.) | e-mail from a certain C. | e-mail  | Details on some chapters | Mostly Resolved
 [FF6](https://github.com/kmccurdy/techdsc/wiki/FF6---Feedback-from-Diego-N.) | e-mail from Diego Naranjo | e-mail  | Remarks to Chapter 1&2
 [FF7](https://github.com/kmccurdy/techdsc/wiki/FF7---Feedback-from-Femi) | e-mail from Femi  | e-mail | Amendement Hardware Obsolescence
 [FF8](https://github.com/kmccurdy/techdsc/wiki/FF8-Feedback-from-Louis) | e-mail from Louis H. | e-mail | Feedback on details of the whole paper
