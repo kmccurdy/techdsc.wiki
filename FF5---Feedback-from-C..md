@@ -37,3 +37,5 @@ ends with a question
 Appendix
 10)
 "human problems" -- maybe a term that includes human stewardship for the ecosystem and biosphere (animals, plants) would be better. Throughout the paper it is taken care of to mention equality, it would be great if this sentence (and potentially others) are not anothropomorphized. "Humanitarian" is not the solution, but maybe already a bit better.
+
+**sub_guy Added: and the problems of all lifeforms that humans are responsable for.**
