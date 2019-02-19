@@ -36,6 +36,8 @@ The right to be offline should be a fundamental right. Going off the grid should
 
 - 70) "obtained through" this sounds like  expropriation. It's taking property that shouldn't be theirs, but giving it to the state who shouldn't have it either. There is some thought on "data analysis as utility" (Jeremy Rifkin?) but I'm not so sure that it should be right in the first place to massively hoard and analyze personal data on the populace. If this data and its algorithmically computed "behavioral surplus" is seized, maybe it should be destroyed instead?
 
+**sub_guy deleted the sentence about "obtained data"**
+
 - 77) Disagree that its "key." Should focus on incentives instead (although for example tax breaks for those who want to invest is also public funding, of course..)
 
 - 86) In entertainment ROI is very quick after release. Why the 70 years copyright if what the law aims to allow is mere recuperation of cost.
