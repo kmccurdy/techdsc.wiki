@@ -62,6 +62,8 @@ The right to be offline should be a fundamental right. Going off the grid should
 
 - 148) Less confrontational, to "contain the formation of monopolies"
 
+**sub_guy added that suggestion**
+
 ---
 
 **Annex 1.8**
@@ -76,6 +78,8 @@ Why is there nothing about weapons tech?
 
 Tech should SERVE humans, humans should not serve tech. We should not work for robots, robots should work for us.
 
+**sub_guy added that suggestion**
+
 ----
 
 [don't know where these points applied to]
@@ -87,3 +91,5 @@ Tech should SERVE humans, humans should not serve tech. We should not work for r
 - IOT devices should always be fully operable with own storage and aggregation, it should ALWAYS be an option to opt of out the "cloud," without sacrificing the core functions of the device.
 
 - It should always be possible to anonymize the data provided by IOT devices.
+
+**sub_guy added that to Chapter 1 Mid-Term Measures**
