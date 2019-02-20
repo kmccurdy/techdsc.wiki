@@ -14,9 +14,9 @@ I am sending a few comments below to the new draft (https://diem25.org/wp-conten
 
 **sub_guy: deleted**
 
-- In p.14 the paper ask sfor the creation of Data Unions and one of the reasons is to create a "system of monetary or other compensation for users for the contributions they make to the platform". This objective is very dangerous to propose since it might lead to users giving away fundamental rights in exchange of some money (a very small amount, if the value of the data is calculated by what the individual data is worth, and not how that data is valuable in connexion with all the rest of the data processed by the company). I would suggest to delete that example.
+- In p.14 the paper ask sfor the creation of Data Unions and one of the reasons is to create a **"system of monetary or other compensation for users for the contributions they make to the platform"**. This objective is very dangerous to propose since it might lead to users giving away fundamental rights in exchange of some money (a very small amount, if the value of the data is calculated by what the individual data is worth, and not how that data is valuable in connexion with all the rest of the data processed by the company). I would suggest to delete that example.
 
-**sub_guy: deletion requested**
+**sub_guy: deletion requested for the sentence in bold typeface**
 
 - In p.17 I suggest to delete "(and for Disney a bit longer)" since it seems not serious and, without explanation our source, misleading.
 
