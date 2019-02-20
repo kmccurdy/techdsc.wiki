@@ -15,7 +15,7 @@ ID + Link | Content | Original Source | Topics Included | Processed
 [FF5](https://github.com/kmccurdy/techdsc/wiki/FF5---Feedback-from-C.) | e-mail from a certain C. | e-mail  | Details on some chapters | Mostly Resolved
 [FF6](https://github.com/kmccurdy/techdsc/wiki/FF6---Feedback-from-Diego-N.) | e-mail from Diego Naranjo | e-mail  | Remarks to Chapter 1&2 | Mostly Resolved
 [FF7](https://github.com/kmccurdy/techdsc/wiki/FF7---Feedback-from-Femi) | e-mail from Femi  | e-mail | Amendement Hardware Obsolescence | Added to Chapter 2
-[FF8](https://github.com/kmccurdy/techdsc/wiki/FF8-Feedback-from-Louis) | e-mail from Louis H. | e-mail | Feedback on details of the whole paper
+[FF8](https://github.com/kmccurdy/techdsc/wiki/FF8-Feedback-from-Louis) | e-mail from Louis H. | e-mail | Feedback on details of the whole paper | Partly Resolved
 
 
 
